@@ -1,0 +1,1 @@
+Computational Workflows and Research Objects work. http://arxiv.org/pdf/1401.4307v2.pdf
